@@ -16,7 +16,7 @@ The official digital home of NIKOLAS IV, bringing together music, creative direc
 
 ## Website
 
-https://nikolasthefourth.github.io/
+https://nikolasthefourth.github.io/nikolasthefourth
 
 ## Development
 
