@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#292126">
+  <meta name="description" content="This Is What I Noticed. Volume I, an independent photography publication by NIKOLAS IV. Available in digital and hardcover editions.">
+  <title>This Is What I Noticed. Volume I | NIKOLAS IV.</title>
+  <style>
+    :root { color-scheme: dark; --paper:#292126; --ink:#f7ead9; --muted:#d0bfb8; --line:#59474c; }
+    * { box-sizing:border-box; }
+    html { min-width:280px; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Arial, Helvetica, sans-serif; -webkit-font-smoothing:antialiased; }
+    .shell { width:min(100% - 48px,980px); margin:auto; padding:clamp(48px,8vh,100px) 0 32px; }
+    a { color:inherit; }
+    a:focus-visible { outline:3px solid var(--ink); outline-offset:4px; border-radius:4px; }
+    .back { display:inline-block; color:var(--muted); text-decoration:none; font-size:15px; margin-bottom:clamp(36px,6vw,62px); }
+    .back:hover, .catalog:hover { text-decoration:underline; }
+    header { border-bottom:1px solid var(--line); padding-bottom:clamp(25px,4vw,42px); margin-bottom:clamp(24px,4vw,38px); }
+    .eyebrow { color:var(--muted); text-transform:uppercase; letter-spacing:.09em; font-size:13px; margin:0 0 20px; }
+    h1 { margin:0; font-size:clamp(38px,7vw,68px); font-weight:750; line-height:1.04; letter-spacing:-.055em; }
+    .volume { margin:14px 0 0; font-size:clamp(23px,4vw,35px); font-weight:700; letter-spacing:-.035em; }
+    .tagline { margin:20px 0 0; font-size:clamp(16px,2.8vw,23px); color:var(--muted); line-height:1.45; }
+    h2 { margin:0 0 17px; font-size:clamp(18px,2.6vw,23px); font-weight:600; }
+    .tiles { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(10px,1.8vw,16px); }
+    .tile { border-radius:10px; text-decoration:none; color:#2d2023; display:flex; flex-direction:column; justify-content:space-between; min-height:clamp(175px,25vw,215px); padding:clamp(16px,3.1vw,29px); transition:transform .18s ease,filter .18s ease,box-shadow .18s ease; }
+    .digital { background:#d4b99e; }
+    .hardcover { background:#e5a373; }
+    .category { font-size:clamp(11px,1.9vw,17px); line-height:1.35; text-transform:uppercase; letter-spacing:.015em; }
+    .name { display:block; margin-top:24px; font-size:clamp(23px,3.6vw,31px); line-height:1.2; letter-spacing:-.035em; font-weight:700; }
+    .purchase { display:block; margin-top:12px; font-size:14px; line-height:1.4; }
+    @media (hover:hover) { .tile:hover { transform:translateY(-3px); filter:saturate(1.06); box-shadow:0 7px 18px #0004; } }
+    .note { margin:22px 0 0; color:var(--muted); font-size:15px; line-height:1.5; }
+    .catalog { display:inline-block; margin-top:12px; color:var(--ink); text-underline-offset:4px; }
+    footer { margin-top:clamp(24px,4vw,40px); border-top:1px solid var(--line); padding-top:clamp(22px,4vw,36px); color:var(--muted); font-size:clamp(14px,2.1vw,18px); line-height:1.5; }
+    @media (max-width:540px) { .shell { width:calc(100% - 24px); padding-top:42px; } .tile { min-height:160px; padding:14px; } .tiles { grid-template-columns:1fr; } }
+    @media (prefers-reduced-motion:reduce) { .tile { transition:none; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="./">&larr; NIKOLAS IV.</a>
+    <header>
+      <p class="eyebrow">Publications &middot; Photography</p>
+      <h1>This Is What<br>I Noticed.</h1>
+      <p class="volume">Volume I</p>
+      <p class="tagline">An independent photography publication by NIKOLAS IV.</p>
+    </header>
+    <section aria-labelledby="edition-title">
+      <h2 id="edition-title">Choose your edition.</h2>
+      <div class="tiles">
+        <a class="tile digital" href="https://www.lulu.com/shop/nikolas-iv/this-is-what-i-noticed-volume-i/ebook/product-dy26rk5.html?page=1&amp;pageSize=4">
+          <span class="category">Digital edition</span>
+          <span><span class="name">eBook</span><span class="purchase">Purchase on Lulu &rarr;</span></span>
+        </a>
+        <a class="tile hardcover" href="https://www.lulu.com/shop/nikolas-iv/this-is-what-i-noticed-volume-i/hardcover/product-v8eg29z.html?page=1&amp;pageSize=4">
+          <span class="category">Print edition</span>
+          <span><span class="name">Hardcover</span><span class="purchase">Purchase on Lulu &rarr;</span></span>
+        </a>
+      </div>
+      <p class="note">Both editions are available through Lulu. Current pricing and ordering details are shown on the respective product pages.</p>
+      <a class="catalog" href="https://www.lulu.com/search?contributor=NIKOLAS+IV&amp;page=1&amp;pageSize=10&amp;adult_audience_rating=&amp;sortBy=PRODUCT_SALES_90_DAYS">View all publications on Lulu &rarr;</a>
+    </section>
+    <footer>Made independently. Always evolving.</footer>
+  </main>
+</body>
+</html>
