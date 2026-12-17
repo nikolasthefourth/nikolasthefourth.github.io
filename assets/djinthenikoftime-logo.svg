@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -46 2220 360" width="2220" height="360" fill="#FFFFFF" fill-rule="evenodd" role="img" aria-labelledby="name detail">
+  <title id="name">djinthenikoftime</title>
+  <desc id="detail">White lowercase wordmark with nik in orange and a clock reading 11:19 in the o.</desc>
+  <g id="djinthe" transform="translate(24.86 0) skewX(-10)">
+    <path transform="translate(0)" d="M0 141C0 94 25 62 65 62C83 62 97 68 105 79V0H165V216H108V201C99 213 84 220 64 220C25 220 0 188 0 141ZM59 141C59 158 68 168 83 168C97 168 106 158 106 141C106 124 97 114 83 114C68 114 59 124 59 141Z"/>
+    <circle cx="206" cy="25" r="31"/>
+    <path transform="translate(176)" d="M0 66H60V205C60 253 40 275 -10 275C-20 275 -26 274 -32 273V226H-24C-5 226 0 222 0 204Z"/>
+    <circle cx="277" cy="25" r="31"/>
+    <path transform="translate(247)" d="M0 66H60V216H0Z"/>
+    <path transform="translate(318)" d="M0 66H57V83C67 69 81 62 102 62C134 62 152 83 152 119V216H92V134C92 122 87 116 77 116C66 116 60 124 60 137V216H0Z"/>
+    <path transform="translate(479)" d="M16 22H76V66H103V114H76V151C76 164 82 168 94 168L103 167V215C94 217 84 219 71 219C34 219 16 201 16 166V114H0V66H16Z"/>
+    <path transform="translate(591)" d="M0 0H60V81C70 69 84 62 102 62C134 62 152 83 152 119V216H92V134C92 122 87 116 77 116C66 116 60 124 60 137V216H0Z"/>
+    <path transform="translate(749)" d="M156 157H59C61 170 69 177 82 177C91 177 98 174 102 168H155C146 202 119 220 80 220C31 220 0 189 0 141C0 95 32 62 79 62C128 62 156 94 156 144ZM58 126H101C100 114 92 106 80 106C68 106 60 114 58 126Z"/>
+  </g>
+  <g id="nik" fill="#FF661D" transform="translate(24.86 0) skewX(-10)">
+    <path transform="translate(912)" d="M0 66H57V83C67 69 81 62 102 62C134 62 152 83 152 119V216H92V134C92 122 87 116 77 116C66 116 60 124 60 137V216H0Z"/>
+    <circle cx="1105" cy="25" r="31"/>
+    <path transform="translate(1075)" d="M0 66H60V216H0Z"/>
+    <path transform="translate(1146)" d="M0 0H60V116L90 66H157L107 135L158 216H90L60 161V216H0Z"/>
+  </g>
+  <g id="clock" transform="translate(1378 141)">
+    <path d="M-79 0a79 79 0 1 0 158 0a79 79 0 1 0-158 0ZM-52 0a52 52 0 1 0 104 0a52 52 0 1 0-104 0Z"/>
+    <path d="M-10.16 -27.16L0 0 34.715 15.456" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="ftime" transform="translate(24.86 0) skewX(-10)">
+    <path transform="translate(1461)" d="M17 216V114H0V66H17V61C17 19 40 -3 87 -3C96 -3 104 -2 111 0V47C107 46 103 46 99 46C84 46 77 51 77 64V66H102V114H77V216Z"/>
+    <path transform="translate(1572)" d="M16 22H76V66H103V114H76V151C76 164 82 168 94 168L103 167V215C94 217 84 219 71 219C34 219 16 201 16 166V114H0V66H16Z"/>
+    <circle cx="1714" cy="25" r="31"/>
+    <path transform="translate(1684)" d="M0 66H60V216H0Z"/>
+    <path transform="translate(1755)" d="M0 66H57V83C68 68 83 62 100 62C120 62 133 70 141 84C153 69 169 62 187 62C215 62 231 81 231 115V216H171V134C171 122 167 116 158 116C148 116 145.5 124 145.5 136V216H85.5V134C85.5 122 82 116 73 116C63 116 60 124 60 136V216H0Z"/>
+    <path transform="translate(1992)" d="M156 157H59C61 170 69 177 82 177C91 177 98 174 102 168H155C146 202 119 220 80 220C31 220 0 189 0 141C0 95 32 62 79 62C128 62 156 94 156 144ZM58 126H101C100 114 92 106 80 106C68 106 60 114 58 126Z"/>
+  </g>
+</svg>
