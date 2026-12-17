@@ -5,3 +5,73 @@
 
 /* V0.3.3: secondary music projects and direct social links */
 .projects-tile{background:var(--brown);color:var(--cream);min-height:clamp(120px,18vw,175px)}.projects-tile .name{font-family:var(--serif);font-size:clamp(25px,4.7vw,44px)}.elsewhere{border-top:1px solid var(--line);margin-top:35px;padding-top:24px;text-align:center}.elsewhere h2{font:500 12px/1.4 var(--mono);letter-spacing:.075em}.socials{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:18px}.elsewhere .socials{justify-content:center}.social-link{display:inline-flex;align-items:center;gap:7px;font-size:13px;text-decoration:none;min-height:44px;padding:4px}.social-link:hover{color:var(--accent);text-decoration:underline}.projects-heading{font-size:clamp(38px,8vw,76px);max-width:13ch}.project-directory{display:grid;gap:14px}.project-card{border:1px solid var(--line);padding:clamp(20px,5vw,40px);min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}.project-card h2{overflow-wrap:anywhere;font-size:clamp(28px,6vw,52px)}.tiles>.soon:not(.wide){min-height:clamp(110px,17vw,160px)}
+
+
+/* V0.3.6 — footer and project layouts. */
+.elsewhere {
+  padding: 23px 0 8px;
+  text-align: center;
+}
+.elsewhere > .socials,
+.elsewhere .support-links > .socials,
+.elsewhere .after-hours > .socials {
+  margin-top: 12px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 20px;
+}
+.elsewhere .support-links,
+.elsewhere .after-hours {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.elsewhere .social-link {
+  min-height: 44px;
+  padding: 4px 5px;
+  gap: 8px;
+}
+.social-link svg {flex: 0 0 auto}
+.elsewhere + .footer {margin-top: 20px}
+/* Actual artwork and compact profile-style band identity. */
+.sick-project .sick-visuals {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 40px);
+}
+.sick-project .sick-band {width: 100%; height: auto; object-fit: contain}
+.sick-info {min-width: 0}
+.sick-identity {display: flex; align-items: center; gap: 16px; margin-bottom: 16px}
+.sick-avatar {
+  flex: 0 0 auto; width: clamp(84px, 13vw, 120px); aspect-ratio: 1;
+  border-radius: 50%; overflow: hidden; display: grid; place-items: center;
+  background: #242322; border: 1px solid #f4ebdd40;
+}
+.sick-project .sick-avatar .sick-logo {
+  display: block; width: 100%; height: 100%; padding: 11%;
+  object-fit: contain; background: transparent;
+}
+.project-tagline {
+  font: italic clamp(18px, 3vw, 25px)/1.3 var(--serif);
+  color: var(--muted); margin-top: 8px;
+}
+.sick-identity .project-tagline {font-size: clamp(16px, 2.5vw, 21px); margin-top: 4px}
+.sick-project .actions, .dj-project .actions {margin-top: 12px}
+.project-card .action {max-width: 100%; overflow-wrap: anywhere}
+.dj-project {background: #29211F; color: var(--cream)}
+.dj-logo {padding: clamp(8px, 2vw, 18px) 0}
+.dj-logo img {width: min(100%, 660px); height: auto}
+@media (max-width: 700px) {
+  .sick-project .sick-visuals {grid-template-columns: 1fr; gap: 28px}
+  .sick-identity {margin-bottom: 8px}
+  .sick-avatar {width: 96px}
+}
+@media (max-width: 550px) {
+  .elsewhere > .socials,
+  .elsewhere .support-links > .socials,
+  .elsewhere .after-hours > .socials {gap: 4px 12px}
+  .elsewhere .social-link {font-size: 12px; padding-inline: 2px; gap: 6px}
+  .elsewhere .social-link svg {width: 20px; height: 20px}
+  .project-card {gap: 16px}
+}
